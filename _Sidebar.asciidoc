@@ -1,0 +1,9 @@
+什么是跨域
+当两个域具有相同的协议(如http), 相同的端口(如80)，相同的host（如www.google.com)，那么我们就可以认为它们是相同的域（协议，域名，端口都必须相同）。
+跨域就指着协议，域名，端口不一致，出于安全考虑，跨域的资源之间是无法交互的(例如一般情况跨域的JavaScript无法交互，当然有很多解决跨域的方案)
+ 
+Access-Control-Allow-Origin
+Access-Control-Allow-Origin是HTML5中定义的一种解决资源跨域的策略。
+他是通过服务器端返回带有Access-Control-Allow-Origin标识的Response header，用来解决资源的跨域权限问题。
+ 
+使用方法，在response添加 Access-Control-Allow-Origin
