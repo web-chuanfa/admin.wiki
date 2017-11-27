@@ -1,1 +1,9 @@
-什么是跨域
+集合
+Response对象只有一个集合--Cookies，Cookies数据集合允许将数据设置在客户端的浏览器中。若指定的cookie不存在，则创建它。若存在，则自动更新数据。
+语法:Response.Cookies(Cookie)[Key.Attribute]
+这里的cookie是指定cookie的名称。而如果指定了key，则该cookie就是一个字典。attribute指定cookie自身的有关信息。attribute参数可以是下列之一:
+Domain只写。若被指定，则cookie将被发送到对该域的请求中去。
+Expires只写。指定cookie的过期日期。为了在会话结束后将cookie存储在客户端磁盘上，必须设置该日期。若此项属性的设置未超过当前日期，则在任务结束后cookie将到期。
+HasKeys只读。指定cookie是否包含关键字。
+Path只写。若被指定，则cookie将只发送到对该路径的请求中。如果未设置该属性，则使用应用程序的路径。
+Secure只写。指定Cookie是否安全。
